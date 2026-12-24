@@ -1,6 +1,8 @@
 # Smart City Hub - React Application
 
 A comprehensive Smart City management application built with React, featuring citizen services, admin dashboard, and real-time city data management.
+**Live Demo**
+🌐 https://smartcity01.netlify.app
 
 ## 🚀 Features
 
